@@ -3,5 +3,10 @@
     "name": "Server",
     "address": "pekko.playminecraft.online",
     "modpackId": "amamodpack"
+  },
+  {
+    "name": "das",
+    "address": "pekko.playminecraft.online",
+    "modpackId": "amamodpack"
   }
 ]
