@@ -1,0 +1,26 @@
+[
+  {
+    "id": "squidcraft",
+    "name": "Squid Craft",
+    "description": "Modpack del evento del server",
+    "minecraftVersion": "1.21.1",
+    "loader": "NeoForge",
+    "zipUrl": "https://github.com/TU_USUARIO/modpacks/releases/download/squidcraft-1/squidcraft.zip",
+    "format": "zip",
+    "packVersion": 1,
+    "server": "play.tuserver.com:25565"
+  },
+  {
+    "id": "privado1",
+    "name": "Modpack privado",
+    "description": "Solo con contraseña",
+    "minecraftVersion": "1.21.1",
+    "loader": "Fabric",
+    "zipUrl": "https://github.com/TU_USUARIO/modpacks/releases/download/privado1-1/privado1.zip.enc",
+    "format": "zip",
+    "packVersion": 1,
+    "protected": true,
+    "salt": "PEGA_AQUI_EL_SALT_DE_CIFRARPACK",
+    "check": "PEGA_AQUI_EL_CHECK_DE_CIFRARPACK"
+  }
+]
