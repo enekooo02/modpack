@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Launcher de Pekko</title>
+<meta property="og:title" content="Te han invitado al Launcher de Pekko">
+<meta property="og:description" content="Pulsa para abrirlo en el launcher.">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; background: #141218; color: #f2f2f2;
+         font-family: "Segoe UI", system-ui, sans-serif; padding: 24px; }
+  .card { width: 100%; max-width: 420px; background: #1f1c26; border-radius: 20px; padding: 32px 28px; text-align: center; }
+  .kicker { color: #a6a0b3; font-size: 14px; }
+  h1 { font-size: 26px; margin: 6px 0 10px; }
+  p { color: #a6a0b3; line-height: 1.5; }
+  .btn { display: block; margin-top: 18px; padding: 13px; border-radius: 10px; background: #7f3fe0; color: #fff;
+         font-weight: 600; text-decoration: none; }
+  .btn.sec { background: transparent; color: #c9b3f5; margin-top: 8px; }
+  .small { font-size: 12px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="kicker" id="kicker">Launcher de Pekko</div>
+  <h1 id="title">Abriendo el launcher…</h1>
+  <p id="desc">Si no se abre solo, pulsa el botón.</p>
+  <a class="btn" id="open" href="#">Abrir en el launcher</a>
+  <a class="btn sec" id="dl" href="#">¿No lo tienes? Descárgalo</a>
+  <p class="small">Necesitas un PC con Windows. Si acabas de descargarlo, ábrelo una vez y vuelve a pulsar el enlace.</p>
+</div>
+<script>
+  var raw = "https://raw.githubusercontent.com/enekooo02/modpack/main/";
+  var path = location.hash.slice(1);
+  var kinds = { unirse: "Te han invitado al servidor", modpack: "Te han pasado el modpack", mod: "Te han pasado el mod" };
+  var parts = decodeURIComponent(path.split("?")[0]).split("/");
+  var open = document.getElementById("open");
+  if (!kinds[parts[0]] || !parts[1]) {
+    document.getElementById("title").textContent = "Enlace no válido";
+    document.getElementById("desc").textContent = "Pide a quien te lo pasó que lo copie de nuevo.";
+    open.style.display = "none";
+  } else {
+    var url = "pekko://" + path;
+    open.href = url;
+    document.getElementById("kicker").textContent = kinds[parts[0]];
+    document.getElementById("title").textContent = parts[1].replace(/-/g, " ");
+    setTimeout(function () { location.href = url; }, 400);
+  }
+  fetch(raw + "launcher.json?t=" + Date.now())
+    .then(function (r) { return r.json(); })
+    .then(function (j) { if (j.url) document.getElementById("dl").href = j.url; })
+    .catch(function () {});
+</script>
+</body>
+</html>
