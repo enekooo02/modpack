@@ -30,9 +30,9 @@
     "description": "",
     "minecraftVersion": "1.21.1",
     "loader": "NeoForge",
-    "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-1-20261202195830/server.con.ama.neo.1.21.1.mrpack",
+    "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-2-20261203191526/server.con.ama.neo.1.21.1.mrpack",
     "format": "mrpack",
-    "packVersion": 1,
+    "packVersion": 2,
     "protected": false
   }
 ]
