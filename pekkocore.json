@@ -8,5 +8,15 @@
     "version": "1.0.0",
     "url": "https://github.com/enekooo02/modpack/releases/download/pekko-tortila-1.0.0-20261203191708/tortillas-1.0.0.jar",
     "fileName": "tortillas-1.0.0.jar"
+  },
+  {
+    "id": "mod192222",
+    "name": "Pekko ilegal",
+    "description": "Un mod que añade cosas ilegales",
+    "loader": "NeoForge",
+    "mcVersion": "1.21.1",
+    "version": "1.0.0",
+    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-mod192222-1.0.0-20261203192316/cultivos-1.0.0.jar",
+    "fileName": "cultivos-1.0.0.jar"
   }
 ]
