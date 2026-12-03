@@ -1,17 +1,5 @@
 [
   {
-    "id": "squidcraft",
-    "name": "Squid Craft",
-    "description": "Modpack del evento del server",
-    "minecraftVersion": "1.21.1",
-    "loader": "NeoForge",
-    "zipUrl": "https://github.com/TU_USUARIO/modpacks/releases/download/squidcraft-1/squidcraft.zip",
-    "format": "zip",
-    "packVersion": 1,
-    "protected": false,
-    "server": "play.tuserver.com:25565"
-  },
-  {
     "id": "amamodpack",
     "name": "mod pack con ama",
     "description": "",
