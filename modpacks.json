@@ -33,6 +33,7 @@
     "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-2-20261203191526/server.con.ama.neo.1.21.1.mrpack",
     "format": "mrpack",
     "packVersion": 2,
-    "protected": false
+    "protected": false,
+    "server": "pekko.playminecraft.online"
   }
 ]
