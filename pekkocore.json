@@ -11,12 +11,12 @@
   },
   {
     "id": "cultivos",
-    "name": "Pekko ilegal",
+    "name": "Pekko Ilegal",
     "description": "Un mod que añade cosas ilegales",
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
     "version": "1.0.0",
-    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-mod192222-1.0.0-20261203192316/cultivos-1.0.0.jar",
+    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-cultivos-1.0.0-20261203213856/cultivos-1.0.0.jar",
     "fileName": "cultivos-1.0.0.jar"
   }
 ]
