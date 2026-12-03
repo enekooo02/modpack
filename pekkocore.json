@@ -1,0 +1,12 @@
+[
+  {
+    "id": "tortila",
+    "name": "Pekkotortillas",
+    "description": "Un mod que añade tortillas que dan poderes",
+    "loader": "NeoForge",
+    "mcVersion": "1.21.1",
+    "version": "1.0.0",
+    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-tortila-1.0.0-20261203191708/tortillas-1.0.0.jar",
+    "fileName": "tortillas-1.0.0.jar"
+  }
+]
