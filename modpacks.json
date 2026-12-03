@@ -26,7 +26,7 @@
   },
   {
     "id": "amamodpack",
-    "name": "Nuevo modpack",
+    "name": "mod pack con ama",
     "description": "",
     "minecraftVersion": "1.21.1",
     "loader": "NeoForge",
