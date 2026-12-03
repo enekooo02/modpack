@@ -1,7 +1,7 @@
 [
   {
     "id": "tortila",
-    "name": "Pekkotortillas",
+    "name": "Pekko Tortillas",
     "description": "Un mod que añade tortillas que dan poderes",
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
