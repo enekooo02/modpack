@@ -21,7 +21,7 @@
   },
   {
     "id": "disco",
-    "name": "Discoteca",
+    "name": "Pekko Discoteca",
     "description": "Un mod de discoteca",
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
