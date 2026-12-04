@@ -18,5 +18,15 @@
     "version": "1.0.0",
     "url": "https://github.com/enekooo02/modpack/releases/download/pekko-cultivos-1.0.0-20261203213856/cultivos-1.0.0.jar",
     "fileName": "cultivos-1.0.0.jar"
+  },
+  {
+    "id": "disco",
+    "name": "Discoteca",
+    "description": "Un mod de discoteca",
+    "loader": "NeoForge",
+    "mcVersion": "1.21.1",
+    "version": "1.0.0",
+    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-disco-1.0.0-20261204195842/discoteca-1.0.0.jar",
+    "fileName": "discoteca-1.0.0.jar"
   }
 ]
