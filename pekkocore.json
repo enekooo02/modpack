@@ -36,7 +36,7 @@
   {
     "id": "telefono",
     "name": "Pekko Phone",
-    "description": "",
+    "description": "Un mod de telefono para hablar con tus amigos",
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
     "version": "1.0.0",
