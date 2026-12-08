@@ -40,7 +40,7 @@
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
     "version": "1.0.0",
-    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-telefono-1.0.0-20261205184448/telefonomod-1.0.0.jar",
+    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-telefono-1.0.0-20261208150706/telefonomod-1.0.0.jar",
     "fileName": "telefonomod-1.0.0.jar",
     "dependencies": [
       "simple-voice-chat"
