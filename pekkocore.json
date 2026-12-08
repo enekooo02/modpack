@@ -26,8 +26,8 @@
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
     "version": "1.0.0",
-    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-disco-1.0.0-20261204195842/discoteca-1.0.0.jar",
-    "fileName": "discoteca-1.0.0.jar",
+    "url": "https://github.com/enekooo02/modpack/releases/download/pekko-disco-1.0.0-20261208150638/discoteca-1.0.11.jar",
+    "fileName": "discoteca-1.0.11.jar",
     "dependencies": [
       "watermedia-binaries",
       "watermedia"
