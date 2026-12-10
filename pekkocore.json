@@ -25,7 +25,7 @@
     "description": "Un mod de discoteca",
     "loader": "NeoForge",
     "mcVersion": "1.21.1",
-    "version": "1.0.0",
+    "version": "1.0.11",
     "url": "https://github.com/enekooo02/modpack/releases/download/pekko-disco-1.0.0-20261208150638/discoteca-1.0.11.jar",
     "fileName": "discoteca-1.0.11.jar",
     "dependencies": [
