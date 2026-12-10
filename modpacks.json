@@ -1,13 +1,13 @@
 [
   {
     "id": "amamodpack",
-    "name": "Mod Pack Con Ama",
+    "name": "Mod Pack De Pekko",
     "description": "",
     "minecraftVersion": "1.21.1",
     "loader": "NeoForge",
-    "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-9-20261208151521/Mod.Pack.Con.Ama.mrpack",
+    "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-10-20261210200431/Mod.Pack.Con.Ama.mrpack",
     "format": "mrpack",
-    "packVersion": 9,
+    "packVersion": 10,
     "protected": false,
     "server": "pekko.playminecraft.online"
   }
