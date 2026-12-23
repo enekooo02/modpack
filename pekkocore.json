@@ -64,6 +64,7 @@
     "mcVersion": "1.21.1",
     "version": "1.0.0",
     "url": "https://github.com/enekooo02/modpack/releases/download/pekko-hielo-1.0.0-20261223181126/pekkoice-neoforge-1.21.1-2.2.1.jar",
-    "fileName": "pekkoice-neoforge-1.21.1-2.2.1.jar"
+    "fileName": "pekkoice-neoforge-1.21.1-2.2.1.jar",
+    "image": "https://raw.githubusercontent.com/enekooo02/modpack/main/images/pekko-hielo.png?v=639336427364898362"
   }
 ]
