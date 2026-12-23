@@ -5,9 +5,9 @@
     "description": "",
     "minecraftVersion": "1.21.1",
     "loader": "NeoForge",
-    "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-14-20261223200312/amamodpack.mrpack",
+    "zipUrl": "https://github.com/enekooo02/modpack/releases/download/amamodpack-15-20261223202142/amamodpack.mrpack",
     "format": "mrpack",
-    "packVersion": 14,
+    "packVersion": 15,
     "protected": false,
     "server": "pekko.playminecraft.online"
   }
